@@ -14,14 +14,14 @@ Dans `opencode.json` (projet) ou `~/.config/opencode/opencode.jsonc` :
     "servers": {
       "image-generation": {
         "type": "local",
-        "command": ["node", "C:/chemin/vers/MCP_GATEWAY/src/server.mjs"],
+        "command": ["node", "C:/chemin/vers/image-generation-mcp/src/server.mjs"],
         "environment": {
           "COMFYUI_PORT": "8191",
           "AI_MODELS_ROOT": "C:/chemin/vers/AI_LAB/03_SHARED_TOOLS/models",
           "AI_MODELS_EXTRA_PATHS": "C:/chemin/vers/AI_LAB/03_SHARED_TOOLS/POC/ideogram46",
-          "AI_MODEL_CATALOG_PATH": "C:/chemin/vers/MCP_GATEWAY/models.json",
+          "AI_MODEL_CATALOG_PATH": "C:/chemin/vers/image-generation-mcp/models.json",
           "AI_LAB_DATA_PATH": "C:/chemin/vers/AI_LAB/04_MASTER_REPORT",
-          "AI_WORKFLOWS_ROOT": "C:/chemin/vers/MCP_GATEWAY/workflows",
+          "AI_WORKFLOWS_ROOT": "C:/chemin/vers/image-generation-mcp/workflows",
           "AI_OUTPUT_ROOT": "C:/chemin/vers/sorties",
           "AI_TEMP_ROOT": "C:/chemin/vers/etat"
         },
@@ -44,10 +44,10 @@ Redémarrer OpenCode : les outils sont exposés sous `image-generation_<outil>`.
   "mcpServers": {
     "image-generation": {
       "command": "node",
-      "args": ["C:/chemin/vers/MCP_GATEWAY/src/server.mjs"],
+      "args": ["C:/chemin/vers/image-generation-mcp/src/server.mjs"],
       "env": {
         "AI_LAB_DATA_PATH": "C:/chemin/vers/AI_LAB/04_MASTER_REPORT",
-        "AI_WORKFLOWS_ROOT": "C:/chemin/vers/MCP_GATEWAY/workflows",
+        "AI_WORKFLOWS_ROOT": "C:/chemin/vers/image-generation-mcp/workflows",
         "AI_OUTPUT_ROOT": "C:/chemin/vers/sorties",
         "AI_TEMP_ROOT": "C:/chemin/vers/etat"
       }
@@ -58,7 +58,7 @@ Redémarrer OpenCode : les outils sont exposés sous `image-generation_<outil>`.
 
 ## Tout autre client MCP (STDIO)
 
-- Commande : `node <chemin>/MCP_GATEWAY/src/server.mjs`
+- Commande : `node <chemin>/image-generation-mcp/src/server.mjs`
 - Transport : STDIO, un message JSON par ligne.
 - Environment : au minimum `AI_LAB_DATA_PATH`, `AI_WORKFLOWS_ROOT`, `AI_OUTPUT_ROOT`,
   `AI_TEMP_ROOT`, et `COMFYUI_PORT`/`COMFYUI_BASE_URL` si ComfyUI n'est pas sur 8188.

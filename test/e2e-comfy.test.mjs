@@ -6,9 +6,9 @@
  *   $env:COMFYUI_E2E='1'
  *   $env:COMFYUI_PORT='8191'
  *   $env:AI_LAB_DATA_PATH='...\AI_LAB\04_MASTER_REPORT'
- *   $env:AI_WORKFLOWS_ROOT='...\MCP_GATEWAY\workflows'
- *   $env:AI_OUTPUT_ROOT='...\MCP_GATEWAY\outputs'
- *   $env:AI_TEMP_ROOT='...\MCP_GATEWAY\.state'
+ *   $env:AI_WORKFLOWS_ROOT='...\Image Generation MCP\workflows'
+ *   $env:AI_OUTPUT_ROOT='...\Image Generation MCP\outputs'
+ *   $env:AI_TEMP_ROOT='...\Image Generation MCP\.state'
  *   node --test test/e2e-comfy.test.mjs
  *
  * It generates ONE small SDXL image (512x512, 8 steps) - not a benchmark.
