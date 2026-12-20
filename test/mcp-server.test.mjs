@@ -90,7 +90,7 @@ describe('serveur MCP (STDIO, sans ComfyUI)', () => {
       clientInfo: { name: 'test-client', version: '0.0.0' },
     })
     assert.equal(init.result.protocolVersion, '2025-06-18')
-    assert.equal(init.result.serverInfo.name, 'localforge-mcp-gateway')
+    assert.equal(init.result.serverInfo.name, 'image-generation-mcp')
     assert.deepEqual(init.result.capabilities, { tools: {} })
     server.notify('notifications/initialized')
   })

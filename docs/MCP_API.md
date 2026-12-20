@@ -1,4 +1,4 @@
-# API MCP de LocalForge
+# API MCP de l'Image Generation MCP
 
 Transport : **STDIO** (JSON-RPC 2.0, un message JSON par ligne). Outils uniquement.
 17 outils sont exposés via `tools/list` et appelés par `tools/call`.

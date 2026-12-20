@@ -12,7 +12,7 @@ Dans `opencode.json` (projet) ou `~/.config/opencode/opencode.jsonc` :
   "$schema": "https://opencode.ai/config.json",
   "mcp": {
     "servers": {
-      "localforge": {
+      "image-generation": {
         "type": "local",
         "command": ["node", "C:/chemin/vers/MCP_GATEWAY/src/server.mjs"],
         "environment": {
@@ -32,7 +32,7 @@ Dans `opencode.json` (projet) ou `~/.config/opencode/opencode.jsonc` :
 }
 ```
 
-Redémarrer OpenCode : les outils sont exposés sous `localforge_<outil>`. Un serveur
+Redémarrer OpenCode : les outils sont exposés sous `image-generation_<outil>`. Un serveur
 `"disabled": true` peut être activé depuis `/mcps`.
 
 ## Claude Desktop
@@ -42,7 +42,7 @@ Redémarrer OpenCode : les outils sont exposés sous `localforge_<outil>`. Un se
 ```json
 {
   "mcpServers": {
-    "localforge": {
+    "image-generation": {
       "command": "node",
       "args": ["C:/chemin/vers/MCP_GATEWAY/src/server.mjs"],
       "env": {

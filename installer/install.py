@@ -1,4 +1,4 @@
-"""LocalForge model installer - standalone (ComfyUI and MCP not required).
+"""Image Generation MCP model installer - standalone (ComfyUI and MCP not required).
 
 Usage:
     python install.py list [--installed]
@@ -213,7 +213,7 @@ def cmd_status(catalog, args):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Installateur de modèles LocalForge")
+    parser = argparse.ArgumentParser(description="Installateur de modèles Image Generation MCP")
     sub = parser.add_subparsers(dest="command", required=True)
     p_list = sub.add_parser("list")
     p_list.add_argument("--installed", action="store_true")

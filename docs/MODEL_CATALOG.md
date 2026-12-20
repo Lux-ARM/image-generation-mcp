@@ -2,7 +2,7 @@
 
 Deux niveaux existent :
 
-1. **Catalogue déclaratif** (`models.json`, chemin `AI_MODEL_CATALOG_PATH`) : liste logique des modèles exposés par LocalForge, avec architecture, composants (fichier relatif aux racines + source HF), paramètres par défaut et capacités.
+1. **Catalogue déclaratif** (`models.json`, chemin `AI_MODEL_CATALOG_PATH`) : liste logique des modèles exposés par Image Generation MCP, avec architecture, composants (fichier relatif aux racines + source HF), paramètres par défaut et capacités.
 2. **Inventaire local des poids** (`AI_MODELS_ROOT` + `AI_MODELS_EXTRA_PATHS`) : fichiers réellement présents sur le disque, lus par le MCP pour vérifier la disponibilité.
 
 ## Structure d'une entrée

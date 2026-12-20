@@ -1,6 +1,6 @@
-# Modèles de LocalForge MCP
+# Modèles de l'Image Generation MCP
 
-Ce document liste les modèles référencés par le catalogue LocalForge. **Aucun poids n'est distribué par ce dépôt.**
+Ce document liste les modèles référencés par le catalogue Image Generation MCP. **Aucun poids n'est distribué par ce dépôt.**
 
 > **Avertissement licences** : les licences des poids sont **UNKNOWN** tant qu'elles n'ont pas été lues sur la carte officielle de chaque dépôt. Elles ne peuvent jamais être déduites de la licence du code (ComfyUI est GPL-3.0, cela ne dit rien de la licence des poids). Vérifiez chaque licence avant tout usage, en particulier commercial.
 

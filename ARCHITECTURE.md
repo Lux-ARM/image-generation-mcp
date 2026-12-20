@@ -1,12 +1,12 @@
-# Architecture de LocalForge MCP
+# Architecture de l'Image Generation MCP
 
-LocalForge est une passerelle **MCP locale** (STDIO, JSON-RPC) qui expose ComfyUI comme moteur de génération d'images à n'importe quel agent compatible MCP. Elle ne dépend d'aucun client particulier.
+Image Generation MCP est une passerelle **MCP locale** (STDIO, JSON-RPC) qui expose ComfyUI comme moteur de génération d'images à n'importe quel agent compatible MCP. Elle ne dépend d'aucun client particulier.
 
 ```
 Agent MCP (OpenCode, client générique…)
    │  STDIO : JSON-RPC 2.0, un message par ligne
    ▼
-LocalForge (src/server.mjs)
+Image Generation MCP (src/server.mjs)
    ├── tools.mjs        17 outils MCP
    ├── adapters.mjs     graphes API ComfyUI par famille de modèles
    ├── workflows.mjs    chargement et validation des workflows
@@ -55,7 +55,7 @@ Toutes les images et métadonnées restent sous `AI_OUTPUT_ROOT`, jamais dans le
 
 ## Limites de concurrence
 
-Une génération GPU à la fois ; les autres requêtes attendent. Le backend ComfyUI gère sa propre file, LocalForge la bride.
+Une génération GPU à la fois ; les autres requêtes attendent. Le backend ComfyUI gère sa propre file, Image Generation MCP la bride.
 
 ## Sécurité
 

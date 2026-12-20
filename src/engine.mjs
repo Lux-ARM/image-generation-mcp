@@ -24,7 +24,7 @@ export function buildAdapterPrompt({ adapter, components, params = {}, defaults 
   const p = {
     ...resolved,
     negative_prompt: resolved.negative_prompt ?? '',
-    filename_prefix: resolved.filename_prefix ?? 'localforge',
+    filename_prefix: resolved.filename_prefix ?? 'image-generation',
   }
   return { prompt: definition.build({ components, p }), applied: p }
 }

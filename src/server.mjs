@@ -22,7 +22,7 @@ import { createGenerationRunner } from './generation.mjs'
 import { createTools } from './tools.mjs'
 import { discoverModels, loadCatalogue, readJson } from './catalog.mjs'
 
-const SERVER_NAME = 'localforge-mcp-gateway'
+const SERVER_NAME = 'image-generation-mcp'
 const SERVER_VERSION = '0.1.0'
 const SUPPORTED_PROTOCOLS = ['2024-11-05', '2025-03-26', '2025-06-18']
 const LATEST_PROTOCOL = '2025-06-18'
@@ -136,7 +136,7 @@ async function handleRequest(message) {
       protocolVersion: SUPPORTED_PROTOCOLS.includes(requested) ? requested : LATEST_PROTOCOL,
       capabilities: { tools: {} },
       serverInfo: { name: SERVER_NAME, version: SERVER_VERSION },
-      instructions: 'LocalForge : passerelle locale de génération d\'images (et de médias à terme) via ComfyUI - découverte des modèles, intelligence AI-Lab, workflows et jobs asynchrones.',
+      instructions: 'Image Generation MCP : passerelle locale de génération d\'images (et de médias à terme) via ComfyUI - découverte des modèles, intelligence AI-Lab, workflows et jobs asynchrones.',
     })
     return
   }

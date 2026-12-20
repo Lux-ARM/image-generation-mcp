@@ -1,10 +1,10 @@
-# LocalForge MCP
+# Image Generation MCP
 
 Passerelle **MCP locale** (STDIO, JSON-RPC) qui rend ComfyUI utilisable par n'importe quel agent compatible MCP : découverte de modèles, génération d'images, suivi de jobs et gestion du backend. Zéro dépendance npm, Node.js ≥ 20.
 
 ## Le problème résolu
 
-ComfyUI est un moteur puissant mais son API (graphes de nodes, file, WebSocket) n'est pas directement exploitable par un agent. LocalForge traduit des appels simples (`generate_image` avec un `model_id` et un prompt) en graphes ComfyUI, gère la file, les jobs, les sorties et les erreurs - sans que l'agent voie jamais un workflow.
+ComfyUI est un moteur puissant mais son API (graphes de nodes, file, WebSocket) n'est pas directement exploitable par un agent. Image Generation MCP traduit des appels simples (`generate_image` avec un `model_id` et un prompt) en graphes ComfyUI, gère la file, les jobs, les sorties et les erreurs - sans que l'agent voie jamais un workflow.
 
 ## Architecture
 
@@ -68,4 +68,4 @@ Aucun poids n'est distribué par ce dépôt. Provenance, empreintes et licences 
 - ComfyUI-GGUF : Apache-2.0 (requis pour les modèles GGUF).
 - Modèles : licences UNKNOWN à vérifier modèle par modèle (voir MODELS.md).
 
-La licence du code LocalForge est en cours de décision (Apache-2.0 envisagée ; fichier LICENSE non créé à ce stade).
+La licence du code l'Image Generation MCP est en cours de décision (Apache-2.0 envisagée ; fichier LICENSE non créé à ce stade).

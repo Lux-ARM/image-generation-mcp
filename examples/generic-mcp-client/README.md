@@ -1,13 +1,13 @@
 # Exemple : client MCP générique
 
-Tout client compatible MCP peut lancer LocalForge en STDIO. Exemple de bloc de configuration (adaptez la commande et les chemins) :
+Tout client compatible MCP peut lancer Image Generation MCP en STDIO. Exemple de bloc de configuration (adaptez la commande et les chemins) :
 
 ```json
 {
   "mcpServers": {
-    "localforge": {
+    "image-generation": {
       "command": "node",
-      "args": ["C:/path/to/localforge-mcp/src/server.mjs"],
+      "args": ["C:/path/to/image-generation-mcp/src/server.mjs"],
       "env": {
         "COMFYUI_HOST": "127.0.0.1",
         "COMFYUI_PORT": "8188",
