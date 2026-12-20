@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "description": "Manifeste exemple pour le futur download_models.py. Sources officielles uniquement, chemins de destination configurables, aucune URL fournie par un agent. Les licences UNKNOWN doivent être vérifiées sur la carte du dépôt AVANT téléchargement.",
+  "storage_root_variable": "AI_MODELS_ROOT",
+  "models": [
+    {
+      "id": "sdxl-1.0",
+      "name": "Stable Diffusion XL 1.0 base",
+      "architecture": "sdxl_checkpoint",
+      "source_repository": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+      "download_base_url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main",
+      "files": [
+        {
+          "name": "sd_xl_base_1.0.safetensors",
+          "size": 6938078334,
+          "sha256": "31e35c80fc4829d14f90153f4c74b6c4c7d70a6a0f3c6e7d2b0a8a0f0b8e2dd4",
+          "sha256_note": "préfixe observé dans le manifeste local - hash complet à recopier depuis le manifeste réel"
+        }
+      ],
+      "license": "UNKNOWN",
+      "license_url": null,
+      "gated": false,
+      "requires_auth": false,
+      "commercial_use": "UNKNOWN",
+      "storage_path": "%AI_MODELS_ROOT%/checkpoints/sdxl-1.0"
+    },
+    {
+      "id": "dreamshaper-8",
+      "name": "DreamShaper 8",
+      "architecture": "sd15_checkpoint",
+      "source_repository": "https://huggingface.co/Lykon/DreamShaper",
+      "download_base_url": "https://huggingface.co/Lykon/DreamShaper/resolve/main",
+      "files": [
+        {
+          "name": "DreamShaper_8_pruned.safetensors",
+          "size": 2132625894,
+          "sha256": "879db523c30d3b9017143d56705015e15a2cb5628762c11d086fed9538abd7fd"
+        }
+      ],
+      "license": "UNKNOWN",
+      "license_url": null,
+      "gated": false,
+      "requires_auth": false,
+      "commercial_use": "UNKNOWN",
+      "storage_path": "%AI_MODELS_ROOT%/checkpoints/dreamshaper-8"
+    },
+    {
+      "id": "qwen-image-2.1",
+      "name": "Qwen-Image 2.1 (INT8)",
+      "architecture": "qwen_image",
+      "source_repository": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1",
+      "download_base_url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main",
+      "files": [
+        {
+          "name": "diffusion_models/qwen_image_2.1_int8_convrot.safetensors",
+          "size": 7256783064,
+          "sha256": "cb74113cb03faecd",
+          "sha256_note": "préfixe observé - hash complet à recopier depuis le manifeste réel"
+        }
+      ],
+      "license": "UNKNOWN",
+      "license_url": null,
+      "gated": false,
+      "requires_auth": false,
+      "commercial_use": "UNKNOWN",
+      "storage_path": "%AI_MODELS_ROOT%/diffusion_models/qwen-image-2.1"
+    }
+  ]
+}

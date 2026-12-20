@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "key": "basename du poids principal",
+  "models": [
+    {
+      "model_id": "Model_A",
+      "model_name": "Model A",
+      "primary_weight": "checkpoints/demo-a.safetensors",
+      "comfy_name": "demo-a.safetensors",
+      "in_intelligence": true,
+      "status": "matched"
+    },
+    {
+      "model_id": "Model_B",
+      "model_name": "Model B",
+      "primary_weight": "diffusion_models/demo-b.gguf",
+      "comfy_name": "demo-b.gguf",
+      "in_intelligence": true,
+      "status": "matched"
+    }
+  ]
+}

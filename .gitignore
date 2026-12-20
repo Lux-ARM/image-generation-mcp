@@ -1,0 +1,45 @@
+# --- Environnements et caches ---
+__pycache__/
+*.py[cod]
+node_modules/
+.cache/
+.venv/
+
+# --- Configuration et état locaux (chemins et données de la machine) ---
+.env
+.state/
+outputs/
+logs/
+*.log
+models.json
+opencode.mcp.json
+SESSION_PROMPT_LOCALFORGE.md
+
+# --- Poids de modèles et productions (jamais dans Git) ---
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+
+# --- Résultats locaux et journaux de benchmarks ---
+VALIDATION_RESULTS.json
+*results*.json.tmp
+*.bak-*
+
+# --- Systèmes ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Téléchargements incomplets ---
+*.part
+*.tmp

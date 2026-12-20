@@ -1,0 +1,21 @@
+{
+  "id": "demo",
+  "name": "Demo workflow",
+  "families": ["SDXL"],
+  "models": ["Model_A"],
+  "tasks": ["generation"],
+  "workflow_file": "demo.workflow.json",
+  "output_node": "2",
+  "parameters": {
+    "model": { "node": "3", "input": "ckpt_name", "required": true },
+    "prompt": { "node": "4", "input": "text", "required": true },
+    "negative_prompt": { "node": "5", "input": "text" },
+    "seed": { "node": "1", "input": "seed", "required": true },
+    "steps": { "node": "1", "input": "steps", "min": 1, "max": 40 },
+    "width": { "node": "6", "input": "width", "min": 256, "max": 1024 },
+    "batch_size": { "node": "6", "input": "batch_size", "min": 1, "max": 2 },
+    "filename_prefix": { "node": "2", "input": "filename_prefix", "value": "test/demo" }
+  },
+  "requirements": { "text_encoder": [], "vae": [], "lora": [] },
+  "limits": { "max_batch_size": 2 }
+}

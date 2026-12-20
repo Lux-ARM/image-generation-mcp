@@ -1,0 +1,17 @@
+﻿{
+    "name":  "localforge-mcp-gateway",
+    "version":  "0.1.0",
+    "description":  "MCP gateway for local image generation: model discovery, AI-Lab intelligence, ComfyUI workflows and async jobs.",
+    "type":  "module",
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "scripts":  {
+                    "start":  "node src/server.mjs",
+                    "test":  "node --test test/"
+                },
+    "bin":  {
+                "localforge-mcp":  "src/server.mjs"
+            },
+    "license":  "Apache-2.0"
+}

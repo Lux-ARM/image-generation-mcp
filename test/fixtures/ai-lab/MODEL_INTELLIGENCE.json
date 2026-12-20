@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-01-02T03:04:05",
+  "models": {
+    "Model_A": {
+      "model_id": "Model_A",
+      "model_name": "Model A",
+      "family": "SDXL",
+      "architecture": "sdxl_checkpoint",
+      "global": {
+        "score": 6.5,
+        "rank": 1,
+        "confidence": "Élevé",
+        "qualitative": "Moyen",
+        "spread": 1.0,
+        "components": { "V3": 6.5, "V4": 7.0 }
+      },
+      "technical": {
+        "runs": 8,
+        "mean_seconds": 10.5,
+        "median_seconds": 9.0,
+        "vram_max_mib": 5000,
+        "ram_max_mib": 12000,
+        "comparable_across_campaigns": true,
+        "by_campaign": {
+          "V3": { "runs": 4, "mean_seconds": 10, "median_seconds": 9, "vram_max_mib": 5000 }
+        }
+      },
+      "hall_of_fame": { "total": 3, "10": 1, "9": 2 }
+    },
+    "Model_B": {
+      "model_id": "Model_B",
+      "model_name": "Model B",
+      "family": "DiT",
+      "architecture": "zimage_gguf",
+      "global": {
+        "score": 4.0,
+        "rank": 2,
+        "confidence": "Modéré",
+        "qualitative": "Limité",
+        "spread": 2.5,
+        "components": { "V3": 4.0 }
+      },
+      "technical": {
+        "runs": 4,
+        "mean_seconds": 25.0,
+        "median_seconds": 24.0,
+        "vram_max_mib": 5900,
+        "ram_max_mib": 15000,
+        "comparable_across_campaigns": true,
+        "by_campaign": {}
+      },
+      "hall_of_fame": { "total": 0, "10": 0, "9": 0 }
+    }
+  }
+}

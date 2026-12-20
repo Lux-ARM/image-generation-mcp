@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "model_id": "Juggernaut_XL_v9",
+      "workflow_ids": ["sdxl-txt2img"],
+      "capabilities": ["generation"],
+      "requirements": { "text_encoder": [], "vae": [], "lora": [] },
+      "limits": ["RTX 4050 6 Go : batch 1 et 1024x1024 maximum conseillés."]
+    }
+  ]
+}

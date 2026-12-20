@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-01-02T03:00:00",
+  "campaigns": ["V3", "V4"],
+  "categories": [
+    { "id": "D01", "name": "Photorealism" },
+    { "id": "D02", "name": "Landscapes" }
+  ],
+  "profiles": [
+    {
+      "model_id": "Model_A",
+      "model_name": "Model A",
+      "category": "D01",
+      "category_name": "Photorealism",
+      "appreciation": "FORT",
+      "confidence": "Élevé",
+      "campaigns": {
+        "V3": { "n": 4, "mean": 7.0, "median": 7.0 },
+        "V4": { "n": 4, "mean": 8.0, "median": 8.0 }
+      },
+      "metrics": { "median_campaign_mean": 7.5, "reason": "Médiane des campagnes >= 7." },
+      "comments": []
+    },
+    {
+      "model_id": "Model_A",
+      "model_name": "Model A",
+      "category": "D02",
+      "category_name": "Landscapes",
+      "appreciation": "DONNÉES INSUFFISANTES",
+      "confidence": "Faible",
+      "campaigns": {
+        "V3": { "n": 4, "mean": 3.0, "median": 3.0 },
+        "V4": { "n": 4, "mean": 8.0, "median": 8.0 }
+      },
+      "metrics": { "median_campaign_mean": 5.5, "reason": "Campagnes contradictoires." },
+      "comments": []
+    },
+    {
+      "model_id": "Model_B",
+      "model_name": "Model B",
+      "category": "D01",
+      "category_name": "Photorealism",
+      "appreciation": "FAIBLE",
+      "confidence": "Modéré",
+      "campaigns": {
+        "V3": { "n": 4, "mean": 3.0, "median": 3.0 }
+      },
+      "metrics": { "median_campaign_mean": 3.0, "reason": "Médiane des campagnes < 5." },
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "version": 2,
+  "description": "Catalogue public exemple - composants relatifs aux racines de stockage. Les chemins locaux et validations machine ont ete retires (voir models.json local).",
+  "storage_layout": {
+    "checkpoints": "checkpoints",
+    "diffusion_models": "diffusion_models",
+    "text_encoders": "text_encoders",
+    "vae": "vae",
+    "loras": "loras"
+  },
+  "models": [
+    {
+      "id": "qwen-image-2.1",
+      "name": "Qwen-Image 2.1 officiel",
+      "architecture": "qwen_image",
+      "family": "Qwen",
+      "version": "2.1",
+      "adapter": "qwen_image",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "diffusion_model": {
+          "file": "diffusion_models/qwen_image_2.1_int8_convrot.safetensors",
+          "type": "diffusion",
+          "source": "Comfy-Org/Qwen-Image-2.1/diffusion_models/qwen_image_2.1_int8_convrot.safetensors"
+        },
+        "text_encoder": {
+          "file": "text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+          "type": "encoder",
+          "source": "Comfy-Org/Qwen-Image-2.1/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+          "shared": true
+        },
+        "vae": {
+          "file": "vae/vae/qwen_image_2.1_vae_bf16.safetensors",
+          "type": "vae",
+          "source": "Comfy-Org/Qwen-Image-2.1/vae/qwen_image_2.1_vae_bf16.safetensors"
+        }
+      },
+      "defaults": {
+        "width": 1024,
+        "height": 1024,
+        "steps": 20,
+        "cfg": 2.5,
+        "sampler": "euler",
+        "scheduler": "normal"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    },
+    {
+      "id": "flux2-klein-4b",
+      "name": "FLUX.2 Klein 4B",
+      "architecture": "flux2_gguf",
+      "family": "DiT",
+      "version": "4B",
+      "adapter": "flux2_klein",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "diffusion_model": {
+          "file": "diffusion_models/flux-2-klein-4b-Q4_K_M.gguf",
+          "type": "diffusion",
+          "source": "unsloth/FLUX.2-klein-4B-GGUF/flux-2-klein-4b-Q4_K_M.gguf"
+        },
+        "text_encoder": {
+          "file": "text_encoders/Qwen3-4B-Q4_K_M.gguf",
+          "type": "encoder",
+          "source": "unsloth/Qwen3-4B-GGUF/Qwen3-4B-Q4_K_M.gguf",
+          "shared": true
+        },
+        "vae": {
+          "file": "vae/flux2-vae.safetensors",
+          "type": "vae",
+          "source": null,
+          "shared": true
+        }
+      },
+      "defaults": {
+        "width": 1024,
+        "height": 1024,
+        "steps": 8,
+        "cfg": 1,
+        "sampler": "euler",
+        "scheduler": "normal"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    },
+    {
+      "id": "z-image-turbo",
+      "name": "Z-Image Turbo",
+      "architecture": "zimage_gguf",
+      "family": "DiT",
+      "version": "turbo",
+      "adapter": "z_image",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "diffusion_model": {
+          "file": "diffusion_models/z_image_turbo-Q4_K_M.gguf",
+          "type": "diffusion",
+          "source": "jayn7/Z-Image-Turbo-GGUF/z_image_turbo-Q4_K_M.gguf"
+        },
+        "text_encoder": {
+          "file": "text_encoders/Qwen3-4B-Q4_K_M.gguf",
+          "type": "encoder",
+          "source": "unsloth/Qwen3-4B-GGUF/Qwen3-4B-Q4_K_M.gguf",
+          "shared": true
+        },
+        "vae": {
+          "file": "vae/ae.safetensors",
+          "type": "vae",
+          "source": null,
+          "shared": true
+        }
+      },
+      "defaults": {
+        "width": 1024,
+        "height": 1024,
+        "steps": 8,
+        "cfg": 1,
+        "sampler": "euler",
+        "scheduler": "normal"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    },
+    {
+      "id": "anima-2b",
+      "name": "Anima 2B Turbo",
+      "architecture": "anima_native",
+      "family": "DiT",
+      "version": "2B turbo",
+      "adapter": "anima",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "diffusion_model": {
+          "file": "diffusion_models/anima-turbo-v1.2b.safetensors",
+          "type": "diffusion",
+          "source": null
+        },
+        "text_encoder": {
+          "file": "text_encoders/qwen_3_06b_base.safetensors",
+          "type": "encoder",
+          "source": null,
+          "shared": true
+        },
+        "vae": {
+          "file": "vae/qwen_image_vae.safetensors",
+          "type": "vae",
+          "source": null,
+          "shared": true
+        }
+      },
+      "defaults": {
+        "width": 1024,
+        "height": 1024,
+        "steps": 10,
+        "cfg": 1,
+        "sampler": "euler",
+        "scheduler": "normal"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    },
+    {
+      "id": "realvisxl-v5",
+      "name": "RealVisXL V5.0",
+      "architecture": "sdxl_checkpoint",
+      "family": "SDXL",
+      "version": "V5.0",
+      "adapter": "sdxl",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "checkpoint": {
+          "file": "checkpoints/RealVisXL_V5.0_fp16.safetensors",
+          "type": "checkpoint",
+          "source": "SG161222/RealVisXL_V5.0/RealVisXL_V5.0_fp16.safetensors"
+        }
+      },
+      "defaults": {
+        "width": 832,
+        "height": 1216,
+        "steps": 28,
+        "cfg": 7,
+        "sampler": "dpmpp_2m",
+        "scheduler": "karras"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    },
+    {
+      "id": "wai-illustrious-v17",
+      "name": "WAI-illustrious v17",
+      "architecture": "sdxl_checkpoint",
+      "family": "SDXL",
+      "version": "v17",
+      "adapter": "sdxl",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "checkpoint": {
+          "file": "checkpoints/waiIllustriousSDXL_v170.safetensors",
+          "type": "checkpoint",
+          "source": "LyliaEngine/waiIllustriousSDXL_v170/waiIllustriousSDXL_v170.safetensors"
+        }
+      },
+      "defaults": {
+        "width": 832,
+        "height": 1216,
+        "steps": 28,
+        "cfg": 5.5,
+        "sampler": "euler_ancestral",
+        "scheduler": "normal"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    },
+    {
+      "id": "juggernaut-xl-v9",
+      "name": "Juggernaut XL v9",
+      "architecture": "sdxl_checkpoint",
+      "family": "SDXL",
+      "version": "v9",
+      "adapter": "sdxl",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "checkpoint": {
+          "file": "checkpoints/Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+          "type": "checkpoint",
+          "source": "RunDiffusion/Juggernaut-XL-v9/Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors"
+        }
+      },
+      "defaults": {
+        "width": 832,
+        "height": 1216,
+        "steps": 28,
+        "cfg": 5,
+        "sampler": "dpmpp_2m",
+        "scheduler": "karras"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    },
+    {
+      "id": "sdxl-1.0",
+      "name": "SDXL 1.0 base",
+      "architecture": "sdxl_checkpoint",
+      "family": "SDXL",
+      "version": "1.0",
+      "adapter": "sdxl",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "checkpoint": {
+          "file": "checkpoints/sd_xl_base_1.0.safetensors",
+          "type": "checkpoint",
+          "source": "stabilityai/stable-diffusion-xl-base-1.0/sd_xl_base_1.0.safetensors"
+        }
+      },
+      "defaults": {
+        "width": 832,
+        "height": 1216,
+        "steps": 28,
+        "cfg": 7,
+        "sampler": "dpmpp_2m",
+        "scheduler": "karras"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    },
+    {
+      "id": "dreamshaper-8",
+      "name": "DreamShaper 8",
+      "architecture": "sd15_checkpoint",
+      "family": "SD1.5",
+      "version": "8",
+      "adapter": "sd15",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "checkpoint": {
+          "file": "checkpoints/DreamShaper_8_pruned.safetensors",
+          "type": "checkpoint",
+          "source": "Lykon/DreamShaper/DreamShaper_8_pruned.safetensors"
+        }
+      },
+      "defaults": {
+        "width": 512,
+        "height": 768,
+        "steps": 28,
+        "cfg": 7,
+        "sampler": "euler_ancestral",
+        "scheduler": "normal"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    },
+    {
+      "id": "realistic-vision-v6",
+      "name": "Realistic Vision V6.0",
+      "architecture": "sd15_checkpoint",
+      "family": "SD1.5",
+      "version": "6.0",
+      "adapter": "sd15",
+      "capabilities": [
+        "text-to-image"
+      ],
+      "components": {
+        "checkpoint": {
+          "file": "checkpoints/Realistic_Vision_V6.0_NV_B1_fp16.safetensors",
+          "type": "checkpoint",
+          "source": "SG161222/Realistic_Vision_V6.0_B1_noVAE/Realistic_Vision_V6.0_NV_B1_fp16.safetensors"
+        }
+      },
+      "defaults": {
+        "width": 512,
+        "height": 768,
+        "steps": 28,
+        "cfg": 7,
+        "sampler": "euler_ancestral",
+        "scheduler": "normal"
+      },
+      "execution_validated": true,
+      "license": "UNKNOWN - verifier la carte du depot source",
+      "source_repository": null
+    }
+  ]
+}
