@@ -46,8 +46,11 @@
         "scheduler": "normal"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "Qwen Research License",
+      "source_repository": null,
+      "license_status": "LICENSE_VERIFIED",
+      "commercial_use": "no_without_separate_license",
+      "license_url": "https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE"
     },
     {
       "id": "flux2-klein-4b",
@@ -87,8 +90,11 @@
         "scheduler": "normal"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "Apache-2.0",
+      "source_repository": null,
+      "license_status": "DECLARED_ONLY",
+      "commercial_use": "yes",
+      "license_url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
     },
     {
       "id": "z-image-turbo",
@@ -128,8 +134,11 @@
         "scheduler": "normal"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "Apache-2.0",
+      "source_repository": null,
+      "license_status": "DECLARED_ONLY",
+      "commercial_use": "yes",
+      "license_url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
     },
     {
       "id": "anima-2b",
@@ -169,8 +178,11 @@
         "scheduler": "normal"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "CircleStone Non-Commercial License v1.2",
+      "source_repository": null,
+      "license_status": "LICENSE_VERIFIED",
+      "commercial_use": "no_for_weights_yes_for_outputs",
+      "license_url": "https://huggingface.co/circlestone-labs/Anima/blob/main/LICENSE.md"
     },
     {
       "id": "realvisxl-v5",
@@ -198,8 +210,11 @@
         "scheduler": "karras"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "OpenRAIL++",
+      "source_repository": null,
+      "license_status": "DECLARED_ONLY",
+      "commercial_use": "yes_with_use_restrictions",
+      "license_url": "https://huggingface.co/SG161222/RealVisXL_V5.0"
     },
     {
       "id": "wai-illustrious-v17",
@@ -227,8 +242,11 @@
         "scheduler": "normal"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "CDLA-Permissive-2.0 (declared) - upstream Illustrious XL is FAIPL-1.0-SD",
+      "source_repository": null,
+      "license_status": "DECLARED_ONLY",
+      "commercial_use": "to_be_decided",
+      "license_url": "https://freedevproject.org/faipl-1.0-sd/"
     },
     {
       "id": "juggernaut-xl-v9",
@@ -256,8 +274,11 @@
         "scheduler": "karras"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "CreativeML OpenRAIL-M",
+      "source_repository": null,
+      "license_status": "DECLARED_ONLY",
+      "commercial_use": "yes_with_restrictions_no_paid_api",
+      "license_url": "https://huggingface.co/RunDiffusion/Juggernaut-XL-v9"
     },
     {
       "id": "sdxl-1.0",
@@ -285,8 +306,11 @@
         "scheduler": "karras"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "OpenRAIL++-M",
+      "source_repository": null,
+      "license_status": "LICENSE_VERIFIED",
+      "commercial_use": "yes_with_use_restrictions",
+      "license_url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/main/LICENSE.md"
     },
     {
       "id": "dreamshaper-8",
@@ -314,8 +338,11 @@
         "scheduler": "normal"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "other (no license text)",
+      "source_repository": null,
+      "license_status": "CONFLICTING_EVIDENCE",
+      "commercial_use": "undetermined",
+      "license_url": "https://huggingface.co/Lykon/DreamShaper"
     },
     {
       "id": "realistic-vision-v6",
@@ -343,8 +370,11 @@
         "scheduler": "normal"
       },
       "execution_validated": true,
-      "license": "UNKNOWN - verifier la carte du depot source",
-      "source_repository": null
+      "license": "CreativeML OpenRAIL-M",
+      "source_repository": null,
+      "license_status": "DECLARED_ONLY",
+      "commercial_use": "yes_with_use_restrictions",
+      "license_url": "https://huggingface.co/SG161222/Realistic_Vision_V6.0_B1_noVAE"
     }
   ]
 }
